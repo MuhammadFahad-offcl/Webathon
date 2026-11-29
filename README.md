@@ -2,6 +2,8 @@
 
 ExamSys is a secure examination management system for educational institutions. It brings exam setup, candidate assessments, grading, and results into one role-based web application.
 
+![ExamSys landing page](docs/screenshots/landing.jpg)
+
 ## The problem
 
 Exams are often managed across disconnected tools and manual processes. This can make it harder to keep schedules and question sets consistent, protect assessment data, monitor exam progress, and recover work when a candidate's connection is interrupted.
