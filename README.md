@@ -22,6 +22,10 @@ ExamSys provides a shared workflow for administrators, examiners, and candidates
 
 Accounts are created by an institution administrator. The **Sign up** button on the landing page opens sign-in; public self-registration is not enabled.
 
+## My role
+
+A team of three built ExamSys in a 10-hour hackathon (Web-e-Thon, Technoverse 5.0, COMSATS University Lahore, 27 to 28 November 2026). 75 of the repository's 89 commits are mine: most of the server logic in `examsys/lib`, the shared components in `examsys/components`, many of the routes in `examsys/app` and the tests in `examsys/tests`. A teammate built much of the candidate frontend in `examsys/frontend` and contributed routes and logic. Each member's area is described in [`docs/`](docs/README.md).
+
 ## Technology stack
 
 | Area | Technology |
